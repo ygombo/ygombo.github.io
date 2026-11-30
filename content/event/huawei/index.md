@@ -4,7 +4,7 @@ title: Huawei Tech Day 2024 - Sharing Session
 event: Huawei Tech Day 2024
 event_url: 
 
-location: Online
+location: Kampus UNAMIN, Sorong, Papua Barat Daya
 address:
   street: 
   city: 

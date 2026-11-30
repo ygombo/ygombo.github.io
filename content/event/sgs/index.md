@@ -1,7 +1,7 @@
 ---
 title: AI and the Future of Learning (Opportunities, Ethics, and Challenges)
 
-event: Webinar - STella Gracia School
+event: Webinar - Stella Gracia School
 event_url: 
 
 location: Online

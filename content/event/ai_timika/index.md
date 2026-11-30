@@ -4,7 +4,7 @@ title: AI Ignition road to Timika
 event: AI Ignition by Grasberg Academy
 event_url: 
 
-location: Hotel Horison Diana 
+location: Hotel Horison Diana Timika, Papua Tengah
 address:
   street: Timika
   city: Timika
