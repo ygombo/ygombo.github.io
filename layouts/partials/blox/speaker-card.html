@@ -42,8 +42,10 @@
   .spk-quote::after { content: ""; display: block; width: 4rem; height: 2px; background: var(--spk-accent); margin-top: .9rem; }
   .spk-cite { font-size: .85rem; font-weight: 600; color: var(--spk-muted); margin-top: .5rem; }
   .spk-cta { display: inline-block; margin-top: .75rem; padding: .55rem 1.1rem; border-radius: 9999px; background: var(--spk-accent); color: #fff !important; font-weight: 600; font-size: .9rem; text-decoration: none !important; }
-  .spk-side a.spk-pricing { display: block; width: fit-content; margin-top: .6rem; font-size: .85rem; color: var(--spk-muted); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--spk-line); }
-  .spk-side a.spk-pricing:hover { color: var(--spk-ink); text-decoration-color: currentColor; }
+  .spk-side a.spk-pricing { display: inline-block; margin-top: .75rem; margin-left: .35rem; padding: .5rem 1rem; border-radius: 9999px; border: 1px solid #a3a3a3; font-size: .85rem; font-weight: 600; color: var(--spk-ink); text-decoration: none; }
+  .spk-side a.spk-pricing:hover { border-color: var(--spk-ink); color: var(--spk-ink); text-decoration: none; }
+  .dark .spk-side a.spk-pricing { border-color: #737373; }
+  .dark .spk-side a.spk-pricing:hover { border-color: var(--spk-ink); }
   @media (max-width: 768px) {
     .spk-grid { grid-template-columns: 1fr; }
     .spk-head { flex-direction: column-reverse; align-items: flex-start; gap: 1rem; }
