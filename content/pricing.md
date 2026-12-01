@@ -3,6 +3,11 @@ title: 'Typical Pricing'
 summary: 'Typical pricing for keynotes, hands-on AI workshops and team AI programs by Yoshua Gombo, Ph.D.'
 date: 2026-12-01
 type: landing
+# Hidden for now: page is not published or listed. Delete this "build" block to restore.
+build:
+  render: never
+  list: never
+  publishResources: false
 
 design:
   spacing: '4rem'

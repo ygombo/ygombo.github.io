@@ -68,9 +68,10 @@ sections:
       button:
         text: Invite me to speak
         url: mailto:gombo.yoshua@gmail.com?subject=Speaking%20invitation
-      pricing_link:
-        text: Typical pricing
-        url: /pricing/
+      # Pricing hidden for now (keep for later). Uncomment the 3 lines below to restore.
+#      pricing_link:
+#        text: Typical pricing
+#        url: /pricing/
       quote: My dream is to see humans and robots working together.
       credentials:
         - Ph.D. & M.S., Mechanical Engineering, University of Washington
