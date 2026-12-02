@@ -14,7 +14,17 @@ marketing:
     site_type: Person
     local_business_type: ''
     org_name: ''
-    description: 'Yoshua Gombo, Ph.D. — robotics engineer, Co-Founder & CTO of Konstruksi.AI, and AI speaker. Keynotes, hands-on AI workshops, and robotics & AI technical classes.'
+    description: 'Yoshua Gombo, Ph.D. — AI speaker and robotics expert in Indonesia, and Co-Founder & CTO of tech startup Konstruksi.AI. Keynotes and workshops on AI and digital transformation.'
+    # Topics this site should be found for. Used for the keywords meta tag and the Person schema (layouts/partials/hooks/head-end/seo.html).
+    keywords:
+      - AI
+      - AI speaker
+      - AI expert
+      - Robotics
+      - Robotics expert
+      - Startup
+      - Technology in Indonesia
+      - Digital transformation
     twitter: ''
   analytics:
     google_analytics: ''

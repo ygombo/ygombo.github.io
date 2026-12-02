@@ -1,5 +1,6 @@
 ---
 title: "DSR Planar Simulation"
+summary: "Interactive 2D simulation of a robot team carrying a flexible object, comparing standard control with Delayed Self-Reinforcement (DSR) to reduce deformation."
 type: simulation
 layout: simulation
 date: 2026-09-17

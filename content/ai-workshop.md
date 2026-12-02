@@ -1,6 +1,8 @@
 ---
 title: 'AI Hands-on Workshop'
-summary: 'Typical modules covered in the AI hands-on workshop by Yoshua Gombo.'
+seo:
+  title: 'AI Hands-on Workshop for Teams: 11 Modules | {brand}'
+summary: 'A practical AI workshop by Yoshua Gombo, Ph.D.: 11 modules covering how AI and LLMs work, prompting, generative AI at work, hallucinations and ethics. In English or Bahasa Indonesia.'
 date: 2026-11-19
 type: landing
 

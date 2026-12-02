@@ -1,5 +1,7 @@
 ---
 title: Projects
+# Template demo content: hidden from the site and search engines
+draft: true
 date: 2024-05-19
 type: page
 

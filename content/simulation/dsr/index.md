@@ -1,5 +1,6 @@
 ---
 title: "Standard vs DSR Simulation"
+summary: "Interactive simulation comparing standard consensus control with Delayed Self-Reinforcement (DSR) for cohesive multi-robot transport, based on Yoshua Gombo's Ph.D. research."
 type: simulation
 layout: simulation
 date: 2023-08-24

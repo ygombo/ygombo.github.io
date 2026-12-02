@@ -51,6 +51,8 @@ interests:
   - Robotics
   - Controls
   - AI & Machine Learning
+  - Digital Transformation
+  - Tech Startups in Indonesia
 
 education:
   - area: Ph.D. Mechanical Engineering

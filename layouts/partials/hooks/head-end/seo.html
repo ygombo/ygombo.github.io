@@ -1,0 +1,45 @@
+{{/* SEO additions (auto-included in <head> by Hugo Blox):
+     1. Tag/category/publication-type listing pages are thin content: ask search engines not to index them.
+     2. Homepage: schema.org Person data so search engines understand who the site is about
+        (name, job, organization, education, profiles). Built from content/authors/admin/_index.md. */}}
+
+{{ if in (slice "taxonomy" "term") .Kind }}
+  <meta name="robots" content="noindex, follow" />
+{{ end }}
+
+{{ if .IsHome }}
+  {{ with site.Params.marketing.seo.keywords }}<meta name="keywords" content="{{ delimit . ", " }}" />{{ end }}
+  {{ with site.GetPage "/authors/admin" }}
+    {{ $p := .Params }}
+    {{ $person := dict
+      "@context" "https://schema.org"
+      "@type" "Person"
+      "@id" (printf "%s#person" site.BaseURL)
+      "name" .Title
+      "honorificSuffix" "Ph.D."
+      "url" site.BaseURL
+      "description" site.Params.marketing.seo.description
+      "jobTitle" (slice "Co-Founder & CTO" "Robotics Engineer" "AI Speaker" "AI Expert" "Supervising Lecturer")
+    }}
+    {{ with (.Resources.ByType "image").GetMatch "*avatar*" }}
+      {{ $person = merge $person (dict "image" (.Fill "400x400 Center").Permalink) }}
+    {{ end }}
+    {{ with $p.organizations }}
+      {{ $orgs := slice }}
+      {{ range . }}{{ $o := dict "@type" "Organization" "name" .name }}{{ with .url }}{{ $o = merge $o (dict "url" .) }}{{ end }}{{ $orgs = $orgs | append $o }}{{ end }}
+      {{ $person = merge $person (dict "worksFor" $orgs) }}
+    {{ end }}
+    {{ with $p.education }}
+      {{ $schools := slice }}
+      {{ $seen := slice }}
+      {{ range . }}{{ if not (in $seen .institution) }}{{ $seen = $seen | append .institution }}{{ $schools = $schools | append (dict "@type" "CollegeOrUniversity" "name" .institution) }}{{ end }}{{ end }}
+      {{ $person = merge $person (dict "alumniOf" $schools) }}
+    {{ end }}
+    {{ $topics := union (slice "Artificial Intelligence") ($p.interests | default slice) }}
+    {{ with $topics }}{{ $person = merge $person (dict "knowsAbout" .) }}{{ end }}
+    {{ $same := slice }}
+    {{ range $p.profiles }}{{ if hasPrefix .url "http" }}{{ $same = $same | append .url }}{{ end }}{{ end }}
+    {{ with $same }}{{ $person = merge $person (dict "sameAs" .) }}{{ end }}
+    <script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>
+  {{ end }}
+{{ end }}

@@ -1,6 +1,9 @@
 ---
 # Leave the homepage title empty to use the site title
 title: ""
+# Title shown in Google results and link previews
+seo:
+  title: "Yoshua Gombo, Ph.D. | AI Speaker & Robotics Expert in Indonesia"
 date: 2026-11-19
 type: landing
 
@@ -44,7 +47,7 @@ sections:
         A tech founder and researcher from Papua, Yoshua makes AI practical and approachable, from boardrooms to classrooms, and champions education for the next generation of Indonesian scholars.
       topics:
         - title: AI for Everyone
-          description: Keynotes on AI literacy, prompt writing and AI in business and industry
+          description: Keynotes on AI literacy, prompt writing, digital transformation and AI in business and industry
         - title: Hands-on AI Workshops
           description: Practical sessions where teams put AI tools to work on real tasks
           link:

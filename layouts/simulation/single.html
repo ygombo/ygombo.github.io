@@ -1,6 +1,8 @@
 {{ define "main" }}
 <main class="min-h-screen px-4 py-8 sm:px-6 lg:px-8">
   <article class="mx-auto max-w-screen-2xl">
+    {{/* The visible title is inside the simulation iframe; this heading gives the page itself an H1 for search engines and screen readers. */}}
+    <h1 class="sr-only">{{ .Title }}</h1>
     {{ .Content }}
   </article>
 </main>

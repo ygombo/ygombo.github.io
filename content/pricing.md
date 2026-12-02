@@ -1,5 +1,7 @@
 ---
 title: 'Typical Pricing'
+seo:
+  title: 'AI Keynote & Workshop Pricing | {brand}'
 summary: 'Typical pricing for keynotes, hands-on AI workshops and team AI programs by Yoshua Gombo, Ph.D.'
 date: 2026-12-01
 type: landing
