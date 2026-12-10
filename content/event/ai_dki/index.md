@@ -34,5 +34,17 @@ image:
 
 slides: ""
 
+# Presentation PDF (in this folder): shows a "Slides" button at the top of the page
+url_slides: webinar-ai-bina-konstruksi-dcktrp-dki.pdf
+
 projects: []
 ---
+
+## Materials
+
+The presentation slides from this webinar (PDF, 32 slides, in Bahasa Indonesia):
+
+<p>
+  <a href="webinar-ai-bina-konstruksi-dcktrp-dki.pdf" target="_blank" rel="noopener">View the slides</a> ·
+  <a href="webinar-ai-bina-konstruksi-dcktrp-dki.pdf" download="Webinar_AI_BinaKonstruksi_DCKTRP_DKI_Yoshua_Gombo.pdf">Download PDF (3 MB)</a>
+</p>
